@@ -188,7 +188,9 @@ class _HttpBackend:
             if r.status_code in (429, 500, 502, 503, 504):
                 self.sleep(min(60.0, 5.0 * 2**attempt))
                 continue
-            r.raise_for_status()
+            if r.status_code >= 400:  # say why (bad key, unknown model, schema) without the key
+                detail = r.text.replace(self._key(), "***")[:800]
+                raise RuntimeError(f"{self.name}: HTTP {r.status_code}: {detail}")
             text = self._text(r.json())
             cache.parent.mkdir(parents=True, exist_ok=True)
             cache.write_text(text, encoding="utf-8")
@@ -201,6 +203,7 @@ class _HttpBackend:
 
 class GeminiBackend(_HttpBackend):
     key_env = "GEMINI_API_KEY"
+    min_interval = 6.5  # free-tier reports for Flash-Lite give 10 to 15 requests per minute
 
     @property
     def url(self) -> str:  # type: ignore[override]
