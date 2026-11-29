@@ -1,0 +1,15 @@
+{
+ "system": "A-v1-k0",
+ "split": "val",
+ "n": 50,
+ "backend": "gemini:gemini-3.5-flash-lite",
+ "prompt": "v1",
+ "prompt_hash": "94db28aaffb2",
+ "k": 0,
+ "example_ids": [],
+ "constrained": true,
+ "thinking": "API default",
+ "precision": null,
+ "generation_seconds": 313.0,
+ "date": "2026-11-29"
+}

@@ -1,0 +1,21 @@
+{
+ "system": "A1",
+ "split": "val",
+ "n": 50,
+ "backend": "gemini:gemini-3.5-flash-lite",
+ "prompt": "v4",
+ "prompt_hash": "ccb8b51161e8",
+ "k": 5,
+ "example_ids": [
+  "tsi-loc-pas:Annex §4.2.10.2.3#1",
+  "tsi-loc-pas:Annex §4.2.4.2.1#4",
+  "tsi-prm:Annex §4.2.2.1.2.2#1",
+  "tsi-prm:Annex §Specific case Finland ‘P’#1",
+  "tsi-loc-pas:Appendix K §Test possibility 3#1"
+ ],
+ "constrained": true,
+ "thinking": "API default",
+ "precision": null,
+ "generation_seconds": 0.1,
+ "date": "2026-11-29"
+}
