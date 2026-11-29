@@ -24,6 +24,7 @@ train = [
     "peft==0.21.2",
     "accelerate==1.15.0",
     "xgrammar==0.2.8",
+    "bitsandbytes; sys_platform == 'linux'",  # 4-bit benchmark
     "torch",
     "datasets",
 ]
