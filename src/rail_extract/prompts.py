@@ -50,7 +50,60 @@ data, thresholds that only govern a calculation method or paperwork, bare refere
 specifications, exemptions with no value.
 - Never invent a number or unit that is not in the passage."""
 
-PROMPTS = {"v1": INSTRUCTION_V1}
+# v2 to v5 are the other zero-shot variants tried on validation for the base model. Each changes
+# one thing about how v1 is put. All were written before any base-model output on validation.
+
+# v2: much shorter. A small model may follow a short instruction better.
+INSTRUCTION_V2 = """Extract the measurable requirements from the railway specification passage. A \
+measurable requirement limits or permits a value that a design or test can be checked against.
+
+Answer with JSON only, matching this schema:
+{schema}
+
+Copy numbers, units and quotes exactly as written. comparator is one of >=, <=, >, <, ==, between \
+(value_max only for between). conditions lists the phrases saying when the rule applies. Ignore \
+dates, years, article numbers, definitions and scope sentences. If there is no measurable \
+requirement, answer {{"requirements": []}}."""
+
+# v3: v1 followed by an explicit procedure.
+INSTRUCTION_V3 = (
+    INSTRUCTION_V1
+    + """
+
+Work through the passage in this order:
+1. Find every number.
+2. For each number, decide whether it limits or permits something that can be checked. Drop it if \
+it does not.
+3. For each remaining number, write one requirement and check that its quote contains the number.
+4. If no number remains, answer {{"requirements": []}}."""
+)
+
+# v4: v1 with a warning about empty passages and detail on the two free-text fields.
+INSTRUCTION_V4 = (
+    INSTRUCTION_V1
+    + """
+
+Many passages state no measurable requirement even though they contain numbers. When in doubt, \
+leave the number out. For parameter and conditions, use the passage's own words, not a paraphrase, \
+and give every condition that limits when the rule applies."""
+)
+
+# v5: v1 with the JSON schema replaced by one example of the output shape.
+INSTRUCTION_V5 = INSTRUCTION_V1.replace(
+    "Answer with JSON only, matching this schema:\n{schema}",
+    "Answer with JSON only, in exactly this shape (the values here are placeholders):\n"
+    '{{"requirements": [{{"parameter": "words from the passage", "comparator": "<=", '
+    '"value": 0, "value_max": null, "unit": "unit as written", "conditions": [], '
+    '"quote": "words from the passage"}}]}}',
+)
+
+PROMPTS = {
+    "v1": INSTRUCTION_V1,
+    "v2": INSTRUCTION_V2,
+    "v3": INSTRUCTION_V3,
+    "v4": INSTRUCTION_V4,
+    "v5": INSTRUCTION_V5,
+}
 
 
 def system_prompt(variant: str = "v1") -> str:
