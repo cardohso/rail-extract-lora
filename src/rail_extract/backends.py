@@ -24,6 +24,12 @@ Messages = list[dict]
 CACHE_DIR = Path(__file__).resolve().parents[2] / ".cache" / "api"
 
 
+def count_new_tokens(ids: list[int], eos_ids: set[int]) -> int:
+    """Generated tokens in one row of a batch: up to and including the first end token; what
+    follows is padding."""
+    return next((i + 1 for i, t in enumerate(ids) if t in eos_ids), len(ids))
+
+
 class Backend(Protocol):
     name: str
 
@@ -42,6 +48,23 @@ class MockBackend:
         return [self.fn(m) for m in batch]
 
 
+def load_options(quant: str | None, device: str, dtype) -> dict:
+    """How to load the weights. "4bit" is bitsandbytes NF4 with double quantisation (GPU only)."""
+    if quant is None:
+        return {"dtype": dtype}
+    if quant != "4bit" or device != "cuda":
+        raise SystemExit(f"quantisation '{quant}' on {device}: only 4bit on a GPU is supported")
+    from transformers import BitsAndBytesConfig
+
+    config = BitsAndBytesConfig(
+        load_in_4bit=True,
+        bnb_4bit_quant_type="nf4",
+        bnb_4bit_use_double_quant=True,
+        bnb_4bit_compute_dtype=dtype,
+    )
+    return {"quantization_config": config, "dtype": dtype, "device_map": {"": 0}}
+
+
 class HFBackend:
     """Local model. Greedy decoding; `thinking` is passed to the chat template (off by default)."""
 
@@ -56,6 +79,7 @@ class HFBackend:
         device: str | None = None,
         adapter: str | None = None,
         precision: str = "fp16",
+        quant: str | None = None,
     ) -> None:
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -65,15 +89,20 @@ class HFBackend:
         # fp16 on a GPU (the free T4 has no native bf16 and is several times slower with it);
         # bf16 on the CPU. Training used the same fp16, so B and L systems share one precision.
         gpu = {"fp16": torch.float16, "bf16": torch.bfloat16}[precision]
+        dtype = gpu if device == "cuda" else torch.bfloat16
         net = AutoModelForCausalLM.from_pretrained(
-            model, revision=revision, dtype=gpu if device == "cuda" else torch.bfloat16
+            model, revision=revision, **load_options(quant, device, dtype)
         )
         if adapter:
             from peft import PeftModel
 
             net = PeftModel.from_pretrained(net, adapter)
         name = f"hf:{model}@{(revision or 'local')[:8]}" + (f"+{adapter}" if adapter else "")
-        self._setup(net.to(device), tok, name, constrained, thinking, max_new_tokens, batch_size)
+        if quant:
+            name += f"+{quant}"
+        else:
+            net = net.to(device)  # a quantised model is already on the GPU and cannot be moved
+        self._setup(net, tok, name, constrained, thinking, max_new_tokens, batch_size)
 
     @classmethod
     def from_loaded(cls, net, tok, name: str = "hf:loaded", **options) -> HFBackend:
@@ -108,38 +137,45 @@ class HFBackend:
                 json.dumps(flat_json_schema())
             )
 
+    def render(self, messages: Messages) -> str:
+        return self.tok.apply_chat_template(
+            messages, tokenize=False, add_generation_prompt=True, enable_thinking=self.thinking
+        )
+
+    def generate_batch(self, prompts: list[str]) -> tuple[list[str], list[int]]:
+        """One padded batch: the outputs and how many tokens each one generated."""
+        enc = self.tok(
+            prompts,
+            return_tensors="pt",
+            padding=True,
+            add_special_tokens=False,  # the chat template already wrote them
+        ).to(self.device)
+        procs = None
+        if self.compiled is not None:
+            from xgrammar.contrib.hf import LogitsProcessor
+
+            procs = [LogitsProcessor(self.compiled)]
+        with self.torch.no_grad():
+            new = self.model.generate(
+                **enc,
+                max_new_tokens=self.max_new_tokens,
+                do_sample=False,
+                logits_processor=procs,
+            )[:, enc.input_ids.shape[1] :]
+        eos = self.model.generation_config.eos_token_id
+        eos = self.tok.eos_token_id if eos is None else eos
+        eos_ids = set(eos) if isinstance(eos, list) else {eos}
+        counts = [count_new_tokens(row, eos_ids) for row in new.tolist()]
+        return self.tok.batch_decode(new, skip_special_tokens=True), counts
+
     def generate(self, batch: list[Messages]) -> list[str]:
-        prompts = [
-            self.tok.apply_chat_template(
-                m, tokenize=False, add_generation_prompt=True, enable_thinking=self.thinking
-            )
-            for m in batch
-        ]
+        prompts = [self.render(m) for m in batch]
         order = sorted(range(len(prompts)), key=lambda i: len(prompts[i]))  # similar lengths
         out: dict[int, str] = {}
         for start in range(0, len(order), self.batch_size):
             idx = order[start : start + self.batch_size]
-            enc = self.tok(
-                [prompts[i] for i in idx],
-                return_tensors="pt",
-                padding=True,
-                add_special_tokens=False,  # the chat template already wrote them
-            ).to(self.device)
-            procs = None
-            if self.compiled is not None:
-                from xgrammar.contrib.hf import LogitsProcessor
-
-                procs = [LogitsProcessor(self.compiled)]
-            with self.torch.no_grad():
-                new = self.model.generate(
-                    **enc,
-                    max_new_tokens=self.max_new_tokens,
-                    do_sample=False,
-                    logits_processor=procs,
-                )[:, enc.input_ids.shape[1] :]
-            for i, text in zip(
-                idx, self.tok.batch_decode(new, skip_special_tokens=True), strict=True
-            ):
+            texts, _ = self.generate_batch([prompts[i] for i in idx])
+            for i, text in zip(idx, texts, strict=True):
                 out[i] = text
         return [out[i] for i in range(len(batch))]
 

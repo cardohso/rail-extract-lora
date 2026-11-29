@@ -177,3 +177,28 @@ def test_validation_scoring_writes_predictions_and_results(
     for system in report:
         assert (tmp_path / "predictions" / system / "val.jsonl").exists()
         assert (tmp_path / "results" / f"{system}.val.json").exists()
+
+
+def test_generate_batch_returns_text_and_new_token_counts(model_dir):
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+
+    tok = AutoTokenizer.from_pretrained(model_dir)
+    net = AutoModelForCausalLM.from_pretrained(model_dir)
+    backend = HFBackend.from_loaded(net, tok, max_new_tokens=5)
+    prompt = backend.render([{"role": "user", "content": "hi"}])
+    assert prompt == "<user>hi<assistant>"
+    texts, counts = backend.generate_batch([prompt, prompt + "more"])
+    assert len(texts) == 2 and all(1 <= n <= 5 for n in counts)
+
+
+def test_four_bit_loading_uses_nf4_on_the_gpu():
+    from rail_extract.backends import load_options
+
+    assert load_options(None, "cuda", torch.float16) == {"dtype": torch.float16}
+    with pytest.raises(SystemExit):
+        load_options("4bit", "cpu", torch.float16)
+    pytest.importorskip("bitsandbytes")
+    options = load_options("4bit", "cuda", torch.float16)
+    cfg = options["quantization_config"]
+    assert cfg.load_in_4bit and cfg.bnb_4bit_quant_type == "nf4" and cfg.bnb_4bit_use_double_quant
+    assert cfg.bnb_4bit_compute_dtype == torch.float16 and options["device_map"] == {"": 0}
