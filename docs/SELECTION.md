@@ -27,3 +27,35 @@ answer is empty. L1 writes invalid JSON there, which scores as an empty predicti
 pre-registered rule) and so counts as correct. L2 forces valid JSON and returns 9 to 11
 requirements, all counted as false positives. Part of L1's lead therefore comes from failing in a
 way that happens to score well. The rule is applied unchanged; the report must show this.
+
+## P*: B1 (base model, zero-shot)
+
+Eight prompt variants, the whole budget, run on the base model with thinking off. Scores are
+validation field micro-F1. All records are under `predictions/B*/` and
+`results/baselines_selection.json`.
+
+| Run | F1 | Schema-valid |
+|---|---|---|
+| v1, zero-shot (the training instruction) | 0.355 | 86% |
+| v2, short instruction | 0.029 | 48% |
+| v3, with a procedure | 0.357 | 90% |
+| **v4, with an empty-passage warning** | **0.447** | 92% |
+| v5, example shape instead of schema | 0.392 | 94% |
+| v4, k=3 | 0.153 | 78% |
+| v4, k=5 | 0.289 | 82% |
+| v4, k=8 | 0.136 | 80% |
+
+B1 is v4 zero-shot (0.447), B2 is v4 with k=5 (0.289), and B3 is the v4 zero-shot prompt with
+constrained decoding (0.397). The pre-registered rule picks the best of B1, B2 and B3, so P* = B1.
+The three named runs repeat the generation; B1 scored the same as the run it repeats.
+
+**Notes for the report.**
+- An output that breaks the schema in any one requirement scores as an empty prediction for the
+  whole passage (the pre-registered rule). This drives v2 (mostly empty `quote` strings) and part
+  of the few-shot result.
+- Few-shot made the base model worse. With k >= 3, 8 to 10 of the 21 passages that have
+  requirements got an invalid output and 7 or 8 more got an empty list. The k=3 prompt was rendered
+  with the model's chat template and its turns are formed as intended.
+- Thinking "low" was allowed by the pre-registration and was not tried.
+- The prompts were fixed before any base-model output on validation, but after the fine-tuned
+  model's validation scores had been seen.
