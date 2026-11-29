@@ -59,3 +59,31 @@ The three named runs repeat the generation; B1 scored the same as the run it rep
 - Thinking "low" was allowed by the pre-registration and was not tried.
 - The prompts were fixed before any base-model output on validation, but after the fine-tuned
   model's validation scores had been seen.
+
+## A1: `gemini-3.5-flash-lite`, v4, k=5
+
+Three prompt variants, the whole budget, run once on 2026-11-29 with schema-enforced output at
+temperature 0 and the API's default thinking setting. The plan was fixed in
+`src/rail_extract/run_a1.py` before any A1 output on validation. Records are under
+`predictions/A*/` and `results/a1_selection.json`.
+
+| Run | F1 | Schema-valid |
+|---|---|---|
+| v1, zero-shot | 0.544 | 100% |
+| v4, zero-shot | 0.567 | 100% |
+| **v4, k=5** | **0.594** | 98% |
+
+A1 is v4 with the same five train examples as B2 (precision 0.458, recall 0.843, false extraction on
+31.0% of empty passages). The run saved as `A1` was served from the response cache, so its text is
+identical to `A-v4-k5`. The Groq fallback was not needed.
+
+**Notes for the report.**
+- No interval has been computed for the gaps between the three runs.
+- A1's one invalid reply is on `tsi-loc-pas:Annex §7.1.2.2#8`, despite schema enforcement: 66,016
+  characters that end in a repeating escape sequence. The cause was not investigated. That
+  passage's gold answer is empty, so the invalid reply scores as correct, the same effect as in the
+  L1 caveat.
+- `generation_seconds` includes the 6.5 s pause between requests, so it is not a latency
+  measurement. The value for `A1` itself (0.1 s) is a cache read.
+- As with the small-model prompts, the A1 plan was fixed after the fine-tuned model's validation
+  scores had been seen.

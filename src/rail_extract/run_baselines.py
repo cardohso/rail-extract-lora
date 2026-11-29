@@ -45,6 +45,7 @@ def run_one(
     examples: list[dict],
     constrained: bool,
     root: Path,
+    extra_meta: dict | None = None,
 ) -> float:
     """Generate, save and score one system; returns its field micro-F1."""
     t0 = time.monotonic()
@@ -63,7 +64,7 @@ def run_one(
         "precision": "fp16",
         "generation_seconds": round(time.monotonic() - t0, 1),
         "date": datetime.date.today().isoformat(),
-    }
+    } | (extra_meta or {})
     save(system, "val", records, meta, root)
     result = score_rows(system, "val", rows, {r["id"]: r for r in records})
     out = root / "results" / f"{system}.val.json"
