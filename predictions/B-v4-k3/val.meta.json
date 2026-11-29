@@ -1,0 +1,19 @@
+{
+ "system": "B-v4-k3",
+ "split": "val",
+ "n": 50,
+ "backend": "hf:ibm-granite/granite-4.2-3b@4e9c275e",
+ "prompt": "v4",
+ "prompt_hash": "72e0e5942e84",
+ "k": 3,
+ "example_ids": [
+  "tsi-loc-pas:Annex §4.2.10.2.3#1",
+  "tsi-loc-pas:Annex §4.2.4.2.1#4",
+  "tsi-prm:Annex §4.2.2.1.2.2#1"
+ ],
+ "constrained": false,
+ "thinking": false,
+ "precision": "fp16",
+ "generation_seconds": 402.2,
+ "date": "2026-11-29"
+}

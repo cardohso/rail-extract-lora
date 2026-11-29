@@ -1,0 +1,15 @@
+{
+ "system": "B-v2-k0",
+ "split": "val",
+ "n": 50,
+ "backend": "hf:ibm-granite/granite-4.2-3b@4e9c275e",
+ "prompt": "v2",
+ "prompt_hash": "557c2e87c972",
+ "k": 0,
+ "example_ids": [],
+ "constrained": false,
+ "thinking": false,
+ "precision": "fp16",
+ "generation_seconds": 263.3,
+ "date": "2026-11-29"
+}
