@@ -28,7 +28,10 @@ def read_predictions(system: str, split: str, root: Path = L.ROOT) -> dict[str, 
 
 def evaluate(system: str, split: str, final: bool = False, root: Path = L.ROOT) -> dict:
     rows = load_split(split, final, root)
-    preds = read_predictions(system, split, root)
+    return score_rows(system, split, rows, read_predictions(system, split, root))
+
+
+def score_rows(system: str, split: str, rows: list[dict], preds: dict[str, dict]) -> dict:
     missing = [r["id"] for r in rows if r["id"] not in preds]
     if missing:
         raise SystemExit(f"{len(missing)} passages have no prediction, e.g. {missing[0]}")
