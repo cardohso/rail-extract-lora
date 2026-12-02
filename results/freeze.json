@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-02",
+ "base_model": "ibm-granite/granite-4.2-3b",
+ "base_revision": "4e9c275e232f10211ec88644d106a1f6a1b60e06",
+ "data_sha256": {
+  "data/labels/test.jsonl": "21741d2751138d6991655270a9afb6af49771c5963d188ff7fc953be98fb6d1e",
+  "data/labels/heldout.jsonl": "0f8b20fe33caf3973017631c6afc13e7dee30f571dccea0dae0be4ac0a4b2d8a"
+ },
+ "code_sha256": {
+  "src/rail_extract/prompts.py": "443f360c1b607f069d1ed5d37d5dc3d68518b0d2d04b4726031f4bb26af88952",
+  "src/rail_extract/schema.py": "c997de6f8e3321d1f9d23aabbe9a3b61d076cce5bfdb2d1f9a1599e5aa73dc16",
+  "src/rail_extract/scoring.py": "236a865f8bbb4fdd7827295d1bcd8cf771a304b0c8e80a06174dd629561d4f80",
+  "src/rail_extract/backends.py": "ac3f795f1728cbd4704b740a4212c824b41295d7212b682f3b97cf7fa3edc8e9",
+  "src/rail_extract/regex_baseline.py": "73a72a1ce44899cbe4bef1809acc979f968b097725c887a26e3256c1917f25cb"
+ },
+ "systems": {
+  "R0": {
+   "backend": "regex"
+  },
+  "B1": {
+   "prompt": "v4",
+   "k": 0,
+   "constrained": false,
+   "adapter": null,
+   "quant": null,
+   "val_record": "B1",
+   "prompt_hash": "209f9de8d150"
+  },
+  "B2": {
+   "prompt": "v4",
+   "k": 5,
+   "constrained": false,
+   "adapter": null,
+   "quant": null,
+   "val_record": "B2",
+   "prompt_hash": "ccb8b51161e8"
+  },
+  "B3": {
+   "prompt": "v4",
+   "k": 0,
+   "constrained": true,
+   "adapter": null,
+   "quant": null,
+   "val_record": "B3",
+   "prompt_hash": "209f9de8d150"
+  },
+  "B1-4bit": {
+   "prompt": "v4",
+   "k": 0,
+   "constrained": false,
+   "adapter": null,
+   "quant": "4bit",
+   "val_record": "B1",
+   "prompt_hash": "209f9de8d150"
+  },
+  "L1-C2-s1": {
+   "prompt": "v1",
+   "k": 0,
+   "constrained": false,
+   "adapter": "C2-s1",
+   "quant": null,
+   "val_record": "L1-C2-s1",
+   "prompt_hash": "94db28aaffb2",
+   "adapter_sha256": "a14c3873aa511642c90b4e9b2ae755986f713e885aac91fd7c153d9c00e09489"
+  },
+  "L2-C2-s1": {
+   "prompt": "v1",
+   "k": 0,
+   "constrained": true,
+   "adapter": "C2-s1",
+   "quant": null,
+   "val_record": "L2-C2-s1",
+   "prompt_hash": "94db28aaffb2",
+   "adapter_sha256": "a14c3873aa511642c90b4e9b2ae755986f713e885aac91fd7c153d9c00e09489"
+  },
+  "L1-C2-s1-4bit": {
+   "prompt": "v1",
+   "k": 0,
+   "constrained": false,
+   "adapter": "C2-s1",
+   "quant": "4bit",
+   "val_record": "L1-C2-s1",
+   "prompt_hash": "94db28aaffb2",
+   "adapter_sha256": "a14c3873aa511642c90b4e9b2ae755986f713e885aac91fd7c153d9c00e09489"
+  },
+  "L1-C2-s2": {
+   "prompt": "v1",
+   "k": 0,
+   "constrained": false,
+   "adapter": "C2-s2",
+   "quant": null,
+   "val_record": "L1-C2-s2",
+   "prompt_hash": "94db28aaffb2",
+   "adapter_sha256": "a392abecc188304c85493429d3946729cee558452d1e6b2b08322800d3b8f83a"
+  },
+  "L2-C2-s2": {
+   "prompt": "v1",
+   "k": 0,
+   "constrained": true,
+   "adapter": "C2-s2",
+   "quant": null,
+   "val_record": "L2-C2-s2",
+   "prompt_hash": "94db28aaffb2",
+   "adapter_sha256": "a392abecc188304c85493429d3946729cee558452d1e6b2b08322800d3b8f83a"
+  },
+  "L1-C2-s2-4bit": {
+   "prompt": "v1",
+   "k": 0,
+   "constrained": false,
+   "adapter": "C2-s2",
+   "quant": "4bit",
+   "val_record": "L1-C2-s2",
+   "prompt_hash": "94db28aaffb2",
+   "adapter_sha256": "a392abecc188304c85493429d3946729cee558452d1e6b2b08322800d3b8f83a"
+  },
+  "L1-C2-s3": {
+   "prompt": "v1",
+   "k": 0,
+   "constrained": false,
+   "adapter": "C2-s3",
+   "quant": null,
+   "val_record": "L1-C2-s3",
+   "prompt_hash": "94db28aaffb2",
+   "adapter_sha256": "63ae4327cbc711de903c1a1e1bee61f3576efc8c66b02cc39817a9738b7c3ac1"
+  },
+  "L2-C2-s3": {
+   "prompt": "v1",
+   "k": 0,
+   "constrained": true,
+   "adapter": "C2-s3",
+   "quant": null,
+   "val_record": "L2-C2-s3",
+   "prompt_hash": "94db28aaffb2",
+   "adapter_sha256": "63ae4327cbc711de903c1a1e1bee61f3576efc8c66b02cc39817a9738b7c3ac1"
+  },
+  "L1-C2-s3-4bit": {
+   "prompt": "v1",
+   "k": 0,
+   "constrained": false,
+   "adapter": "C2-s3",
+   "quant": "4bit",
+   "val_record": "L1-C2-s3",
+   "prompt_hash": "94db28aaffb2",
+   "adapter_sha256": "63ae4327cbc711de903c1a1e1bee61f3576efc8c66b02cc39817a9738b7c3ac1"
+  },
+  "A1": {
+   "prompt": "v4",
+   "k": 5,
+   "constrained": true,
+   "adapter": null,
+   "quant": null,
+   "val_record": "A1",
+   "model": "gemini-3.5-flash-lite",
+   "prompt_hash": "ccb8b51161e8"
+  }
+ }
+}
