@@ -1,0 +1,120 @@
+{
+ "system": "B3",
+ "quant": "none",
+ "split": "val",
+ "backend": "hf:ibm-granite/granite-4.2-3b@4e9c275e",
+ "date": "2026-12-02",
+ "prompt": "v4",
+ "k": 0,
+ "constrained": true,
+ "adapter": false,
+ "gpu": "Tesla T4",
+ "versions": {
+  "torch": "2.15.0",
+  "transformers": "5.22.2",
+  "peft": "0.21.2",
+  "xgrammar": "0.2.8",
+  "bitsandbytes": "0.50.2"
+ },
+ "loaded_gpu_gb": 7.32,
+ "max_new_tokens": 2048,
+ "cells": [
+  {
+   "batch_size": 1,
+   "n_passages": 50,
+   "n_batches": 50,
+   "latency_p50_s": 0.878438173500399,
+   "latency_p95_s": 21.256016645349415,
+   "total_s": 284.7207664340076,
+   "passages_per_s": 0.1756106539969889,
+   "new_tokens": 5643,
+   "tokens_per_s": 19.819418410100166,
+   "peak_gpu_gb": 7.5
+  },
+  {
+   "batch_size": 4,
+   "n_passages": 50,
+   "n_batches": 13,
+   "latency_p50_s": 17.138910762001615,
+   "latency_p95_s": 77.07300509200104,
+   "total_s": 338.4314075210041,
+   "passages_per_s": 0.1477404250576148,
+   "new_tokens": 5703,
+   "tokens_per_s": 16.851272882071545,
+   "peak_gpu_gb": 8.05
+  },
+  {
+   "batch_size": 8,
+   "n_passages": 50,
+   "n_batches": 7,
+   "latency_p50_s": 25.933364032998725,
+   "latency_p95_s": 116.14493129599941,
+   "total_s": 283.2886855209963,
+   "passages_per_s": 0.17649840094405814,
+   "new_tokens": 5648,
+   "tokens_per_s": 19.937259370640806,
+   "peak_gpu_gb": 8.78
+  },
+  {
+   "batch_size": 16,
+   "n_passages": 50,
+   "n_batches": 4,
+   "latency_p50_s": 103.88972763299898,
+   "latency_p95_s": 210.64783506899948,
+   "total_s": 372.07116496899835,
+   "passages_per_s": 0.1343828942083327,
+   "new_tokens": 5649,
+   "tokens_per_s": 15.182579387657427,
+   "peak_gpu_gb": 10.42
+  }
+ ],
+ "score": {
+  "n": 50,
+  "f1": 0.3803418803418803,
+  "precision": 0.445,
+  "recall": 0.332089552238806,
+  "per_field": {
+   "parameter": {
+    "precision": 0.4318181818181818,
+    "recall": 0.36538461538461536,
+    "f1": 0.3958333333333333
+   },
+   "comparator": {
+    "precision": 0.29545454545454547,
+    "recall": 0.25,
+    "f1": 0.2708333333333333
+   },
+   "value": {
+    "precision": 0.5909090909090909,
+    "recall": 0.5,
+    "f1": 0.5416666666666666
+   },
+   "unit": {
+    "precision": 0.5789473684210527,
+    "recall": 0.4888888888888889,
+    "f1": 0.5301204819277109
+   },
+   "conditions": {
+    "precision": 0.3,
+    "recall": 0.13432835820895522,
+    "f1": 0.18556701030927836
+   }
+  },
+  "exact_match": 0.5,
+  "fidelity_error_passages": 0.06,
+  "fidelity_error_values": 0.046511627906976744,
+  "json_valid": 1.0,
+  "schema_valid": 0.96,
+  "false_extraction": 0.13793103448275862,
+  "false_extraction_by_stratum": {
+   "match": 0.2222222222222222,
+   "none": 0.0,
+   "numeric": 0.0
+  },
+  "verbatim_quote": 0.9545454545454546,
+  "coarse_comparator": 0.5925925925925926,
+  "f1_verified": 0.3891402714932127,
+  "empty_passages": 29
+ },
+ "scored_batch_size": 1
+}

@@ -1,0 +1,123 @@
+{
+ "system": "L2",
+ "quant": "4bit",
+ "split": "val",
+ "backend": "hf:ibm-granite/granite-4.2-3b@4e9c275e+/kaggle/input/datasets/cardohso/rail-c2-adapters/C2-s1+4bit",
+ "date": "2026-12-02",
+ "prompt": "v1",
+ "k": 0,
+ "constrained": true,
+ "adapter": true,
+ "adapter_run": "C2-s1",
+ "adapter_bytes": 41992291,
+ "adapter_sha256": "a14c3873aa511642c90b4e9b2ae755986f713e885aac91fd7c153d9c00e09489",
+ "gpu": "Tesla T4",
+ "versions": {
+  "torch": "2.15.0",
+  "transformers": "5.22.2",
+  "peft": "0.21.2",
+  "xgrammar": "0.2.8",
+  "bitsandbytes": "0.50.2"
+ },
+ "loaded_gpu_gb": 2.69,
+ "max_new_tokens": 2048,
+ "cells": [
+  {
+   "batch_size": 1,
+   "n_passages": 50,
+   "n_batches": 50,
+   "latency_p50_s": 1.0951517075000083,
+   "latency_p95_s": 37.59154489114973,
+   "total_s": 482.0581634939972,
+   "passages_per_s": 0.1037219235902902,
+   "new_tokens": 4207,
+   "tokens_per_s": 8.727162650887017,
+   "peak_gpu_gb": 2.9
+  },
+  {
+   "batch_size": 4,
+   "n_passages": 50,
+   "n_batches": 13,
+   "latency_p50_s": 19.308289987000535,
+   "latency_p95_s": 129.9606884349996,
+   "total_s": 350.49172233199715,
+   "passages_per_s": 0.1426567214407374,
+   "new_tokens": 4045,
+   "tokens_per_s": 11.540928764555657,
+   "peak_gpu_gb": 3.46
+  },
+  {
+   "batch_size": 8,
+   "n_passages": 50,
+   "n_batches": 7,
+   "latency_p50_s": 23.98501746999864,
+   "latency_p95_s": 159.38141223599996,
+   "total_s": 281.00012128599883,
+   "passages_per_s": 0.17793586625932645,
+   "new_tokens": 4207,
+   "tokens_per_s": 14.971523787059727,
+   "peak_gpu_gb": 4.26
+  },
+  {
+   "batch_size": 16,
+   "n_passages": 50,
+   "n_batches": 4,
+   "latency_p50_s": 65.59149404900018,
+   "latency_p95_s": 278.93661210200116,
+   "total_s": 399.4205327230011,
+   "passages_per_s": 0.12518134623458402,
+   "new_tokens": 4044,
+   "tokens_per_s": 10.124667283453157,
+   "peak_gpu_gb": 6.0
+  }
+ ],
+ "score": {
+  "n": 50,
+  "f1": 0.49230769230769234,
+  "precision": 0.5079365079365079,
+  "recall": 0.47761194029850745,
+  "per_field": {
+   "parameter": {
+    "precision": 0.42105263157894735,
+    "recall": 0.46153846153846156,
+    "f1": 0.44036697247706424
+   },
+   "comparator": {
+    "precision": 0.5087719298245614,
+    "recall": 0.5576923076923077,
+    "f1": 0.5321100917431193
+   },
+   "value": {
+    "precision": 0.5614035087719298,
+    "recall": 0.6153846153846154,
+    "f1": 0.5871559633027523
+   },
+   "unit": {
+    "precision": 0.5283018867924528,
+    "recall": 0.6222222222222222,
+    "f1": 0.5714285714285714
+   },
+   "conditions": {
+    "precision": 0.5357142857142857,
+    "recall": 0.22388059701492538,
+    "f1": 0.3157894736842105
+   }
+  },
+  "exact_match": 0.56,
+  "fidelity_error_passages": 0.04,
+  "fidelity_error_values": 0.017699115044247787,
+  "json_valid": 1.0,
+  "schema_valid": 1.0,
+  "false_extraction": 0.06896551724137931,
+  "false_extraction_by_stratum": {
+   "match": 0.1111111111111111,
+   "none": 0.0,
+   "numeric": 0.0
+  },
+  "verbatim_quote": 1.0,
+  "coarse_comparator": 0.96875,
+  "f1_verified": 0.49612403100775193,
+  "empty_passages": 29
+ },
+ "scored_batch_size": 1
+}

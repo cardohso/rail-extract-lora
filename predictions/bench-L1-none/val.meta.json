@@ -1,0 +1,24 @@
+{
+ "system": "L1",
+ "quant": "none",
+ "split": "val",
+ "backend": "hf:ibm-granite/granite-4.2-3b@4e9c275e+/kaggle/input/datasets/cardohso/rail-c2-adapters/C2-s1",
+ "date": "2026-12-02",
+ "prompt": "v1",
+ "k": 0,
+ "constrained": false,
+ "adapter": true,
+ "adapter_run": "C2-s1",
+ "adapter_bytes": 41992291,
+ "adapter_sha256": "a14c3873aa511642c90b4e9b2ae755986f713e885aac91fd7c153d9c00e09489",
+ "gpu": "Tesla T4",
+ "versions": {
+  "torch": "2.15.0",
+  "transformers": "5.22.2",
+  "peft": "0.21.2",
+  "xgrammar": "0.2.8",
+  "bitsandbytes": "0.50.2"
+ },
+ "loaded_gpu_gb": 7.36,
+ "max_new_tokens": 2048
+}
