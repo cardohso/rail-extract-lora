@@ -21,3 +21,6 @@ data/raw/
 
 # Training runs on the free GPU (checkpoints, adapters)
 runs/
+
+# macOS
+.DS_Store

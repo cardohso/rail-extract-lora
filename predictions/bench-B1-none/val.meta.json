@@ -1,0 +1,21 @@
+{
+ "system": "B1",
+ "quant": "none",
+ "split": "val",
+ "backend": "hf:ibm-granite/granite-4.2-3b@4e9c275e",
+ "date": "2026-12-02",
+ "prompt": "v4",
+ "k": 0,
+ "constrained": false,
+ "adapter": false,
+ "gpu": "Tesla T4",
+ "versions": {
+  "torch": "2.15.0",
+  "transformers": "5.22.2",
+  "peft": "0.21.2",
+  "xgrammar": "0.2.8",
+  "bitsandbytes": "0.50.2"
+ },
+ "loaded_gpu_gb": 7.32,
+ "max_new_tokens": 2048
+}
