@@ -1,0 +1,636 @@
+{
+ "test": {
+  "R0": {
+   "categories": {
+    "empty, correct": 32.0,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 8.0,
+    "requirements, exact": 0.0,
+    "requirements, partly right": 22.0,
+    "requirements, nothing extracted": 8.0,
+    "requirements, invalid output": 0.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 51.0,
+     "fn": 82.0
+    },
+    "comparator": {
+     "fp": 38.0,
+     "fn": 69.0
+    },
+    "value": {
+     "fp": 35.0,
+     "fn": 66.0
+    },
+    "unit": {
+     "fp": 33.0,
+     "fn": 43.0
+    },
+    "conditions": {
+     "fp": 0.0,
+     "fn": 167.0
+    }
+   },
+   "n_gold": 109,
+   "n_pred": 78.0
+  },
+  "B1": {
+   "categories": {
+    "empty, correct": 37.0,
+    "empty, invalid output scored as correct": 2.0,
+    "empty, false extraction": 1.0,
+    "requirements, exact": 1.0,
+    "requirements, partly right": 19.0,
+    "requirements, nothing extracted": 8.0,
+    "requirements, invalid output": 2.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 20.0,
+     "fn": 61.0
+    },
+    "comparator": {
+     "fp": 38.0,
+     "fn": 79.0
+    },
+    "value": {
+     "fp": 38.0,
+     "fn": 79.0
+    },
+    "unit": {
+     "fp": 14.0,
+     "fn": 50.0
+    },
+    "conditions": {
+     "fp": 18.0,
+     "fn": 140.0
+    }
+   },
+   "n_gold": 109,
+   "n_pred": 68.0
+  },
+  "B2": {
+   "categories": {
+    "empty, correct": 36.0,
+    "empty, invalid output scored as correct": 1.0,
+    "empty, false extraction": 3.0,
+    "requirements, exact": 0.0,
+    "requirements, partly right": 15.0,
+    "requirements, nothing extracted": 5.0,
+    "requirements, invalid output": 10.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 28.0,
+     "fn": 68.0
+    },
+    "comparator": {
+     "fp": 37.0,
+     "fn": 77.0
+    },
+    "value": {
+     "fp": 33.0,
+     "fn": 73.0
+    },
+    "unit": {
+     "fp": 13.0,
+     "fn": 50.0
+    },
+    "conditions": {
+     "fp": 36.0,
+     "fn": 133.0
+    }
+   },
+   "n_gold": 109,
+   "n_pred": 69.0
+  },
+  "B3": {
+   "categories": {
+    "empty, correct": 37.0,
+    "empty, invalid output scored as correct": 1.0,
+    "empty, false extraction": 2.0,
+    "requirements, exact": 1.0,
+    "requirements, partly right": 19.0,
+    "requirements, nothing extracted": 8.0,
+    "requirements, invalid output": 2.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 22.0,
+     "fn": 61.0
+    },
+    "comparator": {
+     "fp": 40.0,
+     "fn": 79.0
+    },
+    "value": {
+     "fp": 40.0,
+     "fn": 79.0
+    },
+    "unit": {
+     "fp": 16.0,
+     "fn": 50.0
+    },
+    "conditions": {
+     "fp": 18.0,
+     "fn": 140.0
+    }
+   },
+   "n_gold": 109,
+   "n_pred": 70.0
+  },
+  "L1": {
+   "categories": {
+    "empty, correct": 36.66666666666665,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 3.3333333333333335,
+    "requirements, exact": 5.666666666666665,
+    "requirements, partly right": 21.666666666666657,
+    "requirements, nothing extracted": 1.0,
+    "requirements, invalid output": 1.6666666666666665
+   },
+   "fields": {
+    "parameter": {
+     "fp": 32.33333333333333,
+     "fn": 42.66666666666668
+    },
+    "comparator": {
+     "fp": 24.999999999999996,
+     "fn": 35.33333333333334
+    },
+    "value": {
+     "fp": 15.999999999999998,
+     "fn": 26.333333333333325
+    },
+    "unit": {
+     "fp": 11.000000000000002,
+     "fn": 23.666666666666664
+    },
+    "conditions": {
+     "fp": 28.999999999999993,
+     "fn": 87.66666666666667
+    }
+   },
+   "n_gold": 109,
+   "n_pred": 98.66666666666664
+  },
+  "L2": {
+   "categories": {
+    "empty, correct": 36.66666666666665,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 3.3333333333333335,
+    "requirements, exact": 5.666666666666665,
+    "requirements, partly right": 22.666666666666654,
+    "requirements, nothing extracted": 1.0,
+    "requirements, invalid output": 0.6666666666666666
+   },
+   "fields": {
+    "parameter": {
+     "fp": 39.33333333333334,
+     "fn": 37.66666666666668
+    },
+    "comparator": {
+     "fp": 28.000000000000004,
+     "fn": 26.33333333333333
+    },
+    "value": {
+     "fp": 19.0,
+     "fn": 17.333333333333332
+    },
+    "unit": {
+     "fp": 14.0,
+     "fn": 14.66666666666667
+    },
+    "conditions": {
+     "fp": 31.999999999999996,
+     "fn": 78.66666666666667
+    }
+   },
+   "n_gold": 109,
+   "n_pred": 110.66666666666664
+  },
+  "A1": {
+   "categories": {
+    "empty, correct": 26.0,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 14.0,
+    "requirements, exact": 6.0,
+    "requirements, partly right": 23.0,
+    "requirements, nothing extracted": 1.0,
+    "requirements, invalid output": 0.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 104.0,
+     "fn": 20.0
+    },
+    "comparator": {
+     "fp": 100.0,
+     "fn": 16.0
+    },
+    "value": {
+     "fp": 92.0,
+     "fn": 8.0
+    },
+    "unit": {
+     "fp": 83.0,
+     "fn": 8.0
+    },
+    "conditions": {
+     "fp": 170.0,
+     "fn": 55.0
+    }
+   },
+   "n_gold": 109,
+   "n_pred": 193.0
+  },
+  "B1-4bit": {
+   "categories": {
+    "empty, correct": 30.0,
+    "empty, invalid output scored as correct": 3.0,
+    "empty, false extraction": 7.0,
+    "requirements, exact": 0.0,
+    "requirements, partly right": 25.0,
+    "requirements, nothing extracted": 2.0,
+    "requirements, invalid output": 3.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 49.0,
+     "fn": 51.0
+    },
+    "comparator": {
+     "fp": 88.0,
+     "fn": 90.0
+    },
+    "value": {
+     "fp": 57.0,
+     "fn": 59.0
+    },
+    "unit": {
+     "fp": 28.0,
+     "fn": 46.0
+    },
+    "conditions": {
+     "fp": 21.0,
+     "fn": 152.0
+    }
+   },
+   "n_gold": 109,
+   "n_pred": 107.0
+  },
+  "L1-4bit": {
+   "categories": {
+    "empty, correct": 38.33333333333333,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 1.6666666666666665,
+    "requirements, exact": 1.9999999999999998,
+    "requirements, partly right": 18.666666666666668,
+    "requirements, nothing extracted": 7.33333333333333,
+    "requirements, invalid output": 1.9999999999999998
+   },
+   "fields": {
+    "parameter": {
+     "fp": 20.999999999999996,
+     "fn": 60.333333333333336
+    },
+    "comparator": {
+     "fp": 19.999999999999996,
+     "fn": 59.33333333333333
+    },
+    "value": {
+     "fp": 15.333333333333336,
+     "fn": 54.666666666666664
+    },
+    "unit": {
+     "fp": 12.333333333333336,
+     "fn": 37.666666666666664
+    },
+    "conditions": {
+     "fp": 16.666666666666668,
+     "fn": 126.99999999999994
+    }
+   },
+   "n_gold": 109,
+   "n_pred": 69.66666666666666
+  }
+ },
+ "heldout": {
+  "R0": {
+   "categories": {
+    "empty, correct": 11.0,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 8.0,
+    "requirements, exact": 0.0,
+    "requirements, partly right": 8.0,
+    "requirements, nothing extracted": 3.0,
+    "requirements, invalid output": 0.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 26.0,
+     "fn": 20.0
+    },
+    "comparator": {
+     "fp": 23.0,
+     "fn": 17.0
+    },
+    "value": {
+     "fp": 22.0,
+     "fn": 16.0
+    },
+    "unit": {
+     "fp": 22.0,
+     "fn": 15.0
+    },
+    "conditions": {
+     "fp": 0.0,
+     "fn": 50.0
+    }
+   },
+   "n_gold": 30,
+   "n_pred": 36.0
+  },
+  "B1": {
+   "categories": {
+    "empty, correct": 16.0,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 3.0,
+    "requirements, exact": 1.0,
+    "requirements, partly right": 5.0,
+    "requirements, nothing extracted": 3.0,
+    "requirements, invalid output": 2.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 18.0,
+     "fn": 16.0
+    },
+    "comparator": {
+     "fp": 23.0,
+     "fn": 21.0
+    },
+    "value": {
+     "fp": 17.0,
+     "fn": 15.0
+    },
+    "unit": {
+     "fp": 16.0,
+     "fn": 14.0
+    },
+    "conditions": {
+     "fp": 19.0,
+     "fn": 38.0
+    }
+   },
+   "n_gold": 30,
+   "n_pred": 32.0
+  },
+  "B2": {
+   "categories": {
+    "empty, correct": 15.0,
+    "empty, invalid output scored as correct": 1.0,
+    "empty, false extraction": 3.0,
+    "requirements, exact": 2.0,
+    "requirements, partly right": 4.0,
+    "requirements, nothing extracted": 2.0,
+    "requirements, invalid output": 3.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 33.0,
+     "fn": 19.0
+    },
+    "comparator": {
+     "fp": 40.0,
+     "fn": 26.0
+    },
+    "value": {
+     "fp": 33.0,
+     "fn": 19.0
+    },
+    "unit": {
+     "fp": 33.0,
+     "fn": 18.0
+    },
+    "conditions": {
+     "fp": 53.0,
+     "fn": 40.0
+    }
+   },
+   "n_gold": 30,
+   "n_pred": 44.0
+  },
+  "B3": {
+   "categories": {
+    "empty, correct": 16.0,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 3.0,
+    "requirements, exact": 1.0,
+    "requirements, partly right": 7.0,
+    "requirements, nothing extracted": 3.0,
+    "requirements, invalid output": 0.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 24.0,
+     "fn": 11.0
+    },
+    "comparator": {
+     "fp": 31.0,
+     "fn": 18.0
+    },
+    "value": {
+     "fp": 22.0,
+     "fn": 9.0
+    },
+    "unit": {
+     "fp": 21.0,
+     "fn": 9.0
+    },
+    "conditions": {
+     "fp": 19.0,
+     "fn": 38.0
+    }
+   },
+   "n_gold": 30,
+   "n_pred": 43.0
+  },
+  "L1": {
+   "categories": {
+    "empty, correct": 16.00000000000001,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 3.0,
+    "requirements, exact": 2.6666666666666665,
+    "requirements, partly right": 7.33333333333333,
+    "requirements, nothing extracted": 0.0,
+    "requirements, invalid output": 1.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 31.333333333333336,
+     "fn": 11.0
+    },
+    "comparator": {
+     "fp": 31.333333333333332,
+     "fn": 11.0
+    },
+    "value": {
+     "fp": 29.666666666666664,
+     "fn": 9.333333333333332
+    },
+    "unit": {
+     "fp": 29.666666666666668,
+     "fn": 9.0
+    },
+    "conditions": {
+     "fp": 31.333333333333332,
+     "fn": 33.66666666666667
+    }
+   },
+   "n_gold": 30,
+   "n_pred": 50.333333333333336
+  },
+  "L2": {
+   "categories": {
+    "empty, correct": 16.00000000000001,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 3.0,
+    "requirements, exact": 2.6666666666666665,
+    "requirements, partly right": 7.33333333333333,
+    "requirements, nothing extracted": 0.0,
+    "requirements, invalid output": 1.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 31.333333333333336,
+     "fn": 11.0
+    },
+    "comparator": {
+     "fp": 31.333333333333332,
+     "fn": 11.0
+    },
+    "value": {
+     "fp": 29.666666666666664,
+     "fn": 9.333333333333332
+    },
+    "unit": {
+     "fp": 29.666666666666668,
+     "fn": 9.0
+    },
+    "conditions": {
+     "fp": 31.333333333333332,
+     "fn": 33.66666666666667
+    }
+   },
+   "n_gold": 30,
+   "n_pred": 50.333333333333336
+  },
+  "A1": {
+   "categories": {
+    "empty, correct": 9.0,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 10.0,
+    "requirements, exact": 3.0,
+    "requirements, partly right": 8.0,
+    "requirements, nothing extracted": 0.0,
+    "requirements, invalid output": 0.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 161.0,
+     "fn": 8.0
+    },
+    "comparator": {
+     "fp": 161.0,
+     "fn": 8.0
+    },
+    "value": {
+     "fp": 159.0,
+     "fn": 6.0
+    },
+    "unit": {
+     "fp": 158.0,
+     "fn": 6.0
+    },
+    "conditions": {
+     "fp": 275.0,
+     "fn": 28.0
+    }
+   },
+   "n_gold": 30,
+   "n_pred": 183.0
+  },
+  "B1-4bit": {
+   "categories": {
+    "empty, correct": 16.0,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 3.0,
+    "requirements, exact": 0.0,
+    "requirements, partly right": 7.0,
+    "requirements, nothing extracted": 1.0,
+    "requirements, invalid output": 3.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 13.0,
+     "fn": 16.0
+    },
+    "comparator": {
+     "fp": 16.0,
+     "fn": 19.0
+    },
+    "value": {
+     "fp": 12.0,
+     "fn": 15.0
+    },
+    "unit": {
+     "fp": 12.0,
+     "fn": 15.0
+    },
+    "conditions": {
+     "fp": 4.0,
+     "fn": 45.0
+    }
+   },
+   "n_gold": 30,
+   "n_pred": 27.0
+  },
+  "L1-4bit": {
+   "categories": {
+    "empty, correct": 18.666666666666668,
+    "empty, invalid output scored as correct": 0.0,
+    "empty, false extraction": 0.3333333333333333,
+    "requirements, exact": 1.9999999999999998,
+    "requirements, partly right": 4.0,
+    "requirements, nothing extracted": 4.0,
+    "requirements, invalid output": 1.0
+   },
+   "fields": {
+    "parameter": {
+     "fp": 1.3333333333333333,
+     "fn": 18.0
+    },
+    "comparator": {
+     "fp": 2.333333333333333,
+     "fn": 19.0
+    },
+    "value": {
+     "fp": 1.3333333333333333,
+     "fn": 18.0
+    },
+    "unit": {
+     "fp": 1.3333333333333333,
+     "fn": 17.0
+    },
+    "conditions": {
+     "fp": 1.3333333333333333,
+     "fn": 39.333333333333336
+    }
+   },
+   "n_gold": 30,
+   "n_pred": 13.333333333333336
+  }
+ }
+}
