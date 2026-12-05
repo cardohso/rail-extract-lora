@@ -1,0 +1,24 @@
+{
+ "system": "B2",
+ "split": "heldout",
+ "final": true,
+ "n": 30,
+ "backend": "hf:ibm-granite/granite-4.2-3b@4e9c275e",
+ "prompt": "v4",
+ "prompt_hash": "ccb8b51161e8",
+ "k": 5,
+ "example_ids": [
+  "tsi-loc-pas:Annex §4.2.10.2.3#1",
+  "tsi-loc-pas:Annex §4.2.4.2.1#4",
+  "tsi-prm:Annex §4.2.2.1.2.2#1",
+  "tsi-prm:Annex §Specific case Finland ‘P’#1",
+  "tsi-loc-pas:Appendix K §Test possibility 3#1"
+ ],
+ "constrained": false,
+ "quant": null,
+ "adapter": null,
+ "thinking": false,
+ "precision": "fp16",
+ "generation_seconds": 438.1,
+ "date": "2026-12-04"
+}

@@ -1,0 +1,18 @@
+{
+ "system": "L1-C2-s1",
+ "split": "heldout",
+ "final": true,
+ "n": 30,
+ "backend": "hf:ibm-granite/granite-4.2-3b@4e9c275e+/kaggle/input/datasets/cardohso/rail-c2-adapters/C2-s1",
+ "prompt": "v1",
+ "prompt_hash": "94db28aaffb2",
+ "k": 0,
+ "example_ids": [],
+ "constrained": false,
+ "quant": null,
+ "adapter": "C2-s1",
+ "thinking": false,
+ "precision": "fp16",
+ "generation_seconds": 305.5,
+ "date": "2026-12-04"
+}

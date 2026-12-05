@@ -1,0 +1,18 @@
+{
+ "system": "R0",
+ "split": "heldout",
+ "final": true,
+ "n": 30,
+ "backend": "regex",
+ "prompt": null,
+ "prompt_hash": null,
+ "k": 0,
+ "example_ids": [],
+ "constrained": false,
+ "quant": null,
+ "adapter": null,
+ "thinking": false,
+ "precision": null,
+ "generation_seconds": 0.0,
+ "date": "2026-12-05"
+}
