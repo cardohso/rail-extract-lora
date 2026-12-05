@@ -38,8 +38,11 @@ uv run python -m rail_extract.costs                # GPU hours, API use, shadow 
 ```
 
 Regenerating predictions needs a GPU ([docs/KAGGLE.md](docs/KAGGLE.md),
-[docs/FINAL_RUN.md](docs/FINAL_RUN.md)), the trained adapters (not published) and a Gemini key for
-the API system.
+[docs/FINAL_RUN.md](docs/FINAL_RUN.md)), the trained adapters and a Gemini key for the API system.
+
+**Adapters:** [cardohso/granite-rail-extract-lora](https://huggingface.co/cardohso/granite-rail-extract-lora) on Hugging Face (Apache 2.0). It holds
+the three seeds used in the final run, in folders `C2-s1` to `C2-s3`, with a model card. The model
+card is versioned here as [hf/README.md](hf/README.md).
 
 ## Repository map
 
@@ -65,7 +68,8 @@ loop's own tests need torch: `uv run --frozen --group train pytest tests/test_tr
 
 ## Data and licences
 
-Code: MIT. Base model `ibm-granite/granite-4.2-3b` (Apache 2.0). No weights are committed.
+Code: MIT. Base model `ibm-granite/granite-4.2-3b` (Apache 2.0). No weights are committed to git; the
+adapters are on Hugging Face.
 Passages are from EUR-Lex, © European Union, reused under Commission Decision 2011/833/EU
 ([data/SOURCES.md](data/SOURCES.md)). Consolidated texts have no legal effect, and nothing here is
 legal advice.

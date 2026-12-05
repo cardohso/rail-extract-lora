@@ -319,11 +319,13 @@ uv run python -m rail_extract.costs
 ```
 
 Regenerating predictions needs a GPU (`docs/KAGGLE.md`, `docs/FINAL_RUN.md`), the trained adapters
-(not published), and a Gemini key for A1.
+([cardohso/granite-rail-extract-lora](https://huggingface.co/cardohso/granite-rail-extract-lora) on Hugging Face, Apache 2.0, the exact files of the final
+run), and a Gemini key for A1.
 
 ## 11. Licences and sources
 
 Code: MIT. Base model `ibm-granite/granite-4.2-3b`, Apache 2.0, revision
-`4e9c275e232f10211ec88644d106a1f6a1b60e06`. No weights are committed. Passages are quoted verbatim
+`4e9c275e232f10211ec88644d106a1f6a1b60e06`. No weights are committed to git; the
+three adapters are on Hugging Face (link above). Passages are quoted verbatim
 from EUR-Lex, © European Union, and reused under Commission Decision 2011/833/EU
 (`data/SOURCES.md`).
