@@ -31,7 +31,7 @@ requirement as JSON (parameter, comparator, value or range, unit, conditions, ve
 an empty list.
 
 **Data.** Nine consolidated EUR-Lex texts, 2,503 passages. The splits use leakage-controlled section
-groups (pre-registration section 3):
+groups (pre-registration section 3). Counts: `uv run python -m rail_extract.costs`.
 
 | Split | Passages | With requirements | Gold requirements |
 |---|---|---|---|
@@ -202,13 +202,15 @@ fragility comes from the data, not from the resampling.
 | A1 API requests | 250 (150 validation, 100 test and held-out) |
 | A1 tokens | Not recorded. Estimated from characters at 4 per token: about 430 k input and 70 k output, excluding thinking tokens |
 
-Commands: `uv run python -m rail_extract.tune_table` (training), `results/training/*.json`,
-`predictions/*/*.meta.json`.
+Command: `uv run python -m rail_extract.costs` (writes `results/costs.json`). Per-configuration
+training figures: `uv run python -m rail_extract.tune_table`.
 
 ### 6.2 Shadow cost (published paid prices, December 2026, USD)
 
 Prices: Gemini 3.5 Flash-Lite at $0.30 per million input tokens and $2.50 per million output
-tokens (standard tier); a Google Cloud T4 at $0.35 per GPU-hour on demand, GPU only, without the VM.
+tokens (standard tier; from third-party price lists, not Google's own page); a Google Cloud T4 at
+$0.35 per GPU-hour on demand, GPU only, without the VM. Both are constants in
+`src/rail_extract/costs.py`, which computes this table.
 
 | | Per passage | Basis |
 |---|---|---|
@@ -313,6 +315,7 @@ uv run python -m rail_extract.analysis                # bootstrap, decision, tab
 uv run python -m rail_extract.analysis --exclude-rule6
 uv run python -m rail_extract.error_analysis
 uv run python -m rail_extract.bench_table
+uv run python -m rail_extract.costs
 ```
 
 Regenerating predictions needs a GPU (`docs/KAGGLE.md`, `docs/FINAL_RUN.md`), the trained adapters

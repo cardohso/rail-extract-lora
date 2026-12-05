@@ -1,0 +1,119 @@
+{
+ "labels": {
+  "train": {
+   "passages": 250,
+   "with_requirements": 112,
+   "requirements": 324,
+   "unsure": 33,
+   "sources": {
+    "auto-agreed": 205,
+    "adjudicated": 45
+   },
+   "human_seconds": 0
+  },
+  "val": {
+   "passages": 50,
+   "with_requirements": 21,
+   "requirements": 52,
+   "unsure": 9,
+   "sources": {
+    "auto-agreed": 41,
+    "adjudicated": 9
+   },
+   "human_seconds": 0
+  },
+  "test": {
+   "passages": 70,
+   "with_requirements": 30,
+   "requirements": 109,
+   "unsure": 11,
+   "sources": {
+    "auto-agreed": 57,
+    "adjudicated": 13
+   },
+   "human_seconds": 0
+  },
+  "heldout": {
+   "passages": 30,
+   "with_requirements": 11,
+   "requirements": 30,
+   "unsure": 5,
+   "sources": {
+    "auto-agreed": 21,
+    "adjudicated": 9
+   },
+   "human_seconds": 0
+  }
+ },
+ "gpu_hours": {
+  "training": 5.952999999999999,
+  "validation": 1.1933888888888888,
+  "test_and_heldout": 3.305361111111111,
+  "benchmark": 3.0783908298852767,
+  "total": 13.530140829885276
+ },
+ "training": {
+  "config": "C2",
+  "runs": 3,
+  "minutes": [
+   28.7,
+   24.3,
+   24.4
+  ],
+  "peak_gpu_gb": 11.57,
+  "adapter_mb": 42,
+  "trainable_parameters": 10485760,
+  "gpu": "Tesla T4"
+ },
+ "api": {
+  "runs": {
+   "A-v1-k0.val": {
+    "requests": 50,
+    "input_tokens": 48902,
+    "output_tokens": 8308
+   },
+   "A-v4-k0.val": {
+    "requests": 50,
+    "input_tokens": 52089,
+    "output_tokens": 8377
+   },
+   "A-v4-k5.val": {
+    "requests": 50,
+    "input_tokens": 110402,
+    "output_tokens": 25128
+   },
+   "A1.test": {
+    "requests": 70,
+    "input_tokens": 153342,
+    "output_tokens": 16027
+   },
+   "A1.heldout": {
+    "requests": 30,
+    "input_tokens": 63754,
+    "output_tokens": 12653
+   }
+  },
+  "total": {
+   "requests": 250,
+   "input_tokens": 428489,
+   "output_tokens": 70493
+  }
+ },
+ "shadow": {
+  "prices": {
+   "api_input_usd_per_million": 0.3,
+   "api_output_usd_per_million": 2.5,
+   "gpu_usd_per_hour": 0.35
+  },
+  "a1_tokens_per_passage": {
+   "input": 2170.96,
+   "output": 286.8
+  },
+  "a1_usd_per_passage": 0.001368288,
+  "l1_passages_per_s": 0.18331577931402732,
+  "l1_batch_size": 8,
+  "l1_usd_per_passage": 0.0005303538112541673,
+  "tuning_usd": 2.08355,
+  "break_even_passages": 2486.531792095184
+ }
+}
