@@ -155,3 +155,19 @@ def test_rule6_exclusions_name_real_passages_of_their_split():
     }
     for split, ids in A.RULE6.items():
         assert ids and all(manifest[i] == split for i in ids)
+
+
+def test_precision_and_recall_pool_counts():
+    s = A.Scores(
+        ids=["a", "b"],
+        tp=[2, 1],
+        fp=[1, 0],
+        fn=[0, 2],
+        fidelity=[0.0, 0.0],
+        exact=[0.0, 0.0],
+        empty=[False, False],
+        extracted=[1.0, 1.0],
+    )
+    assert A.metric(s, "precision", [0, 1]) == pytest.approx(3 / 4)
+    assert A.metric(s, "recall", [0, 1]) == pytest.approx(3 / 5)
+    assert A.metric(s, "precision", [1, 1]) == 1.0

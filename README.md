@@ -34,6 +34,7 @@ uv run python -m rail_extract.final_run --score    # re-score all saved test and
 uv run python -m rail_extract.analysis             # bootstrap CIs and the pre-registered decision
 uv run python -m rail_extract.error_analysis       # error categories
 uv run python -m rail_extract.bench_table          # latency, throughput, memory
+uv run python -m rail_extract.costs                # GPU hours, API use, shadow cost
 ```
 
 Regenerating predictions needs a GPU ([docs/KAGGLE.md](docs/KAGGLE.md),

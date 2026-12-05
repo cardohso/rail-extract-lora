@@ -53,6 +53,7 @@ RULE6 = {
 }
 SYSTEMS = ("R0", "B1", "B2", "B3", "L1", "L2", "A1", "B1-4bit", "L1-4bit")
 METRICS = ("f1", "exact_match", "fidelity_error", "false_extraction")
+SYSTEM_METRICS = (*METRICS, "precision", "recall")  # per system only, not compared
 SECONDARY = [
     ("L1", "A1"),
     ("B1", "A1"),
@@ -133,6 +134,10 @@ def seed_spread(
 def metric(s: Scores, name: str, idx: list[int]) -> float | None:
     if name == "f1":
         return f1(sum(s.tp[i] for i in idx), sum(s.fp[i] for i in idx), sum(s.fn[i] for i in idx))
+    if name in ("precision", "recall"):
+        tp = sum(s.tp[i] for i in idx)
+        other = sum((s.fp if name == "precision" else s.fn)[i] for i in idx)
+        return tp / (tp + other) if tp else 0.0
     if name == "exact_match":
         return sum(s.exact[i] for i in idx) / len(idx)
     if name == "fidelity_error":
@@ -246,7 +251,8 @@ def analyse(
         "resamples": resamples,
         "seed": SEED,
         "systems": {
-            name: {m: interval(s, m, by_passage) for m in METRICS} for name, s in systems.items()
+            name: {m: interval(s, m, by_passage) for m in SYSTEM_METRICS}
+            for name, s in systems.items()
         },
         "seeds": {name: seed_spread(name, split, root, exclude) for name in SEEDED},
     }
