@@ -1,0 +1,2154 @@
+{
+ "system": "B1",
+ "split": "heldout",
+ "summary": {
+  "n": 30,
+  "f1": 0.39755351681957185,
+  "precision": 0.41139240506329117,
+  "recall": 0.38461538461538464,
+  "per_field": {
+   "parameter": {
+    "precision": 0.4375,
+    "recall": 0.4666666666666667,
+    "f1": 0.45161290322580644
+   },
+   "comparator": {
+    "precision": 0.28125,
+    "recall": 0.3,
+    "f1": 0.2903225806451613
+   },
+   "value": {
+    "precision": 0.46875,
+    "recall": 0.5,
+    "f1": 0.4838709677419355
+   },
+   "unit": {
+    "precision": 0.4838709677419355,
+    "recall": 0.5172413793103449,
+    "f1": 0.5
+   },
+   "conditions": {
+    "precision": 0.3870967741935484,
+    "recall": 0.24,
+    "f1": 0.2962962962962963
+   }
+  },
+  "exact_match": 0.5666666666666667,
+  "fidelity_error_passages": 0.03333333333333333,
+  "fidelity_error_values": 0.06153846153846154,
+  "json_valid": 1.0,
+  "schema_valid": 0.9333333333333333,
+  "false_extraction": 0.15789473684210525,
+  "false_extraction_by_stratum": {
+   "match": 0.23076923076923078,
+   "none": 0.0,
+   "numeric": 0.0
+  },
+  "verbatim_quote": 0.84375,
+  "coarse_comparator": 0.6,
+  "f1_verified": 0.27303754266211605,
+  "empty_passages": 19
+ },
+ "passages": [
+  {
+   "id": "tsi-inf:Annex §1.2#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "numeric",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §4.2.4.5#2",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §4.2.4.6#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     3
+    ],
+    "comparator": [
+     0,
+     0,
+     3
+    ],
+    "value": [
+     0,
+     0,
+     3
+    ],
+    "unit": [
+     0,
+     0,
+     3
+    ],
+    "conditions": [
+     0,
+     0,
+     4
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     3
+    ],
+    "comparator": [
+     0,
+     0,
+     3
+    ],
+    "value": [
+     0,
+     0,
+     3
+    ],
+    "unit": [
+     0,
+     0,
+     3
+    ],
+    "conditions": [
+     0,
+     0,
+     4
+    ]
+   },
+   "exact": false,
+   "n_gold": 3,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": false,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §4.2.4.7.1#1",
+   "counts": {
+    "parameter": [
+     0,
+     2,
+     0
+    ],
+    "comparator": [
+     0,
+     2,
+     0
+    ],
+    "value": [
+     0,
+     2,
+     0
+    ],
+    "unit": [
+     0,
+     1,
+     0
+    ],
+    "conditions": [
+     0,
+     2,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": false,
+   "n_gold": 0,
+   "n_pred": 2,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 4,
+   "fidelity_errors": 4,
+   "quotes": 2,
+   "quotes_verbatim": 2,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": true
+  },
+  {
+   "id": "tsi-inf:Annex §4.2.5.1#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "numeric",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §4.2.6.2.1#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     1
+    ],
+    "comparator": [
+     0,
+     0,
+     1
+    ],
+    "value": [
+     0,
+     0,
+     1
+    ],
+    "unit": [
+     0,
+     0,
+     1
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     1
+    ],
+    "comparator": [
+     0,
+     0,
+     1
+    ],
+    "value": [
+     0,
+     0,
+     1
+    ],
+    "unit": [
+     0,
+     0,
+     1
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": false,
+   "n_gold": 1,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §4.2.9.4#1",
+   "counts": {
+    "parameter": [
+     1,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     1,
+     1
+    ],
+    "value": [
+     1,
+     0,
+     0
+    ],
+    "unit": [
+     1,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     1,
+     1
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     1,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     1,
+     1
+    ],
+    "value": [
+     1,
+     0,
+     0
+    ],
+    "unit": [
+     1,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     1,
+     1
+    ]
+   },
+   "exact": false,
+   "n_gold": 1,
+   "n_pred": 1,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 2,
+   "fidelity_errors": 0,
+   "quotes": 1,
+   "quotes_verbatim": 1,
+   "coarse_total": 1,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §6.1.1#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "numeric",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §6.1.4.4#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "none",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §6.2.4.12#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §6.2.4.2#1",
+   "counts": {
+    "parameter": [
+     0,
+     1,
+     0
+    ],
+    "comparator": [
+     0,
+     1,
+     0
+    ],
+    "value": [
+     0,
+     1,
+     0
+    ],
+    "unit": [
+     0,
+     1,
+     0
+    ],
+    "conditions": [
+     0,
+     1,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     1,
+     0
+    ],
+    "comparator": [
+     0,
+     1,
+     0
+    ],
+    "value": [
+     0,
+     1,
+     0
+    ],
+    "unit": [
+     0,
+     1,
+     0
+    ],
+    "conditions": [
+     0,
+     1,
+     0
+    ]
+   },
+   "exact": false,
+   "n_gold": 0,
+   "n_pred": 1,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 2,
+   "fidelity_errors": 0,
+   "quotes": 1,
+   "quotes_verbatim": 1,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (10)#1",
+   "counts": {
+    "parameter": [
+     5,
+     0,
+     0
+    ],
+    "comparator": [
+     5,
+     0,
+     0
+    ],
+    "value": [
+     5,
+     0,
+     0
+    ],
+    "unit": [
+     5,
+     0,
+     0
+    ],
+    "conditions": [
+     5,
+     0,
+     10
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     5
+    ],
+    "comparator": [
+     0,
+     0,
+     5
+    ],
+    "value": [
+     0,
+     0,
+     5
+    ],
+    "unit": [
+     0,
+     0,
+     5
+    ],
+    "conditions": [
+     0,
+     0,
+     15
+    ]
+   },
+   "exact": false,
+   "n_gold": 5,
+   "n_pred": 5,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 10,
+   "fidelity_errors": 0,
+   "quotes": 5,
+   "quotes_verbatim": 0,
+   "coarse_total": 5,
+   "coarse_correct": 5,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (11)#1",
+   "counts": {
+    "parameter": [
+     0,
+     1,
+     0
+    ],
+    "comparator": [
+     0,
+     1,
+     0
+    ],
+    "value": [
+     0,
+     1,
+     0
+    ],
+    "unit": [
+     0,
+     1,
+     0
+    ],
+    "conditions": [
+     0,
+     1,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     1,
+     0
+    ],
+    "comparator": [
+     0,
+     1,
+     0
+    ],
+    "value": [
+     0,
+     1,
+     0
+    ],
+    "unit": [
+     0,
+     1,
+     0
+    ],
+    "conditions": [
+     0,
+     1,
+     0
+    ]
+   },
+   "exact": false,
+   "n_gold": 0,
+   "n_pred": 1,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 3,
+   "fidelity_errors": 0,
+   "quotes": 1,
+   "quotes_verbatim": 1,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (14)#1",
+   "counts": {
+    "parameter": [
+     0,
+     12,
+     6
+    ],
+    "comparator": [
+     0,
+     12,
+     6
+    ],
+    "value": [
+     0,
+     12,
+     6
+    ],
+    "unit": [
+     0,
+     12,
+     6
+    ],
+    "conditions": [
+     0,
+     12,
+     18
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     12,
+     6
+    ],
+    "comparator": [
+     0,
+     12,
+     6
+    ],
+    "value": [
+     0,
+     12,
+     6
+    ],
+    "unit": [
+     0,
+     12,
+     6
+    ],
+    "conditions": [
+     0,
+     12,
+     18
+    ]
+   },
+   "exact": false,
+   "n_gold": 6,
+   "n_pred": 12,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 24,
+   "fidelity_errors": 0,
+   "quotes": 12,
+   "quotes_verbatim": 12,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (22)#1",
+   "counts": {
+    "parameter": [
+     1,
+     0,
+     0
+    ],
+    "comparator": [
+     1,
+     0,
+     0
+    ],
+    "value": [
+     1,
+     0,
+     0
+    ],
+    "unit": [
+     1,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     1
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     1,
+     0,
+     0
+    ],
+    "comparator": [
+     1,
+     0,
+     0
+    ],
+    "value": [
+     1,
+     0,
+     0
+    ],
+    "unit": [
+     1,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     1
+    ]
+   },
+   "exact": false,
+   "n_gold": 1,
+   "n_pred": 1,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 2,
+   "fidelity_errors": 0,
+   "quotes": 1,
+   "quotes_verbatim": 1,
+   "coarse_total": 1,
+   "coarse_correct": 1,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (26)#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (3)#1",
+   "counts": {
+    "parameter": [
+     2,
+     0,
+     0
+    ],
+    "comparator": [
+     2,
+     0,
+     0
+    ],
+    "value": [
+     2,
+     0,
+     0
+    ],
+    "unit": [
+     2,
+     0,
+     0
+    ],
+    "conditions": [
+     2,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     2,
+     0,
+     0
+    ],
+    "comparator": [
+     2,
+     0,
+     0
+    ],
+    "value": [
+     2,
+     0,
+     0
+    ],
+    "unit": [
+     2,
+     0,
+     0
+    ],
+    "conditions": [
+     2,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 2,
+   "n_pred": 2,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 4,
+   "fidelity_errors": 0,
+   "quotes": 2,
+   "quotes_verbatim": 2,
+   "coarse_total": 2,
+   "coarse_correct": 2,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (31)#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     1
+    ],
+    "comparator": [
+     0,
+     0,
+     1
+    ],
+    "value": [
+     0,
+     0,
+     1
+    ],
+    "unit": [
+     0,
+     0,
+     1
+    ],
+    "conditions": [
+     0,
+     0,
+     3
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     1
+    ],
+    "comparator": [
+     0,
+     0,
+     1
+    ],
+    "value": [
+     0,
+     0,
+     1
+    ],
+    "unit": [
+     0,
+     0,
+     1
+    ],
+    "conditions": [
+     0,
+     0,
+     3
+    ]
+   },
+   "exact": false,
+   "n_gold": 1,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (33)#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (36)#1",
+   "counts": {
+    "parameter": [
+     5,
+     2,
+     1
+    ],
+    "comparator": [
+     1,
+     6,
+     5
+    ],
+    "value": [
+     6,
+     1,
+     0
+    ],
+    "unit": [
+     6,
+     1,
+     0
+    ],
+    "conditions": [
+     5,
+     2,
+     1
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     5,
+     2,
+     1
+    ],
+    "comparator": [
+     1,
+     6,
+     5
+    ],
+    "value": [
+     6,
+     1,
+     0
+    ],
+    "unit": [
+     6,
+     1,
+     0
+    ],
+    "conditions": [
+     5,
+     2,
+     1
+    ]
+   },
+   "exact": false,
+   "n_gold": 6,
+   "n_pred": 7,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 14,
+   "fidelity_errors": 0,
+   "quotes": 7,
+   "quotes_verbatim": 7,
+   "coarse_total": 6,
+   "coarse_correct": 1,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (50)#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (55)#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (59)#3",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "numeric",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (59)#5",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Annex §P cases (9)#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Appendix E#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Appendix J#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     3
+    ],
+    "comparator": [
+     0,
+     0,
+     3
+    ],
+    "value": [
+     0,
+     0,
+     3
+    ],
+    "unit": [
+     0,
+     0,
+     2
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     3
+    ],
+    "comparator": [
+     0,
+     0,
+     3
+    ],
+    "value": [
+     0,
+     0,
+     3
+    ],
+    "unit": [
+     0,
+     0,
+     2
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": false,
+   "n_gold": 3,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": false,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Appendix J#2",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     1
+    ],
+    "comparator": [
+     0,
+     0,
+     1
+    ],
+    "value": [
+     0,
+     0,
+     1
+    ],
+    "unit": [
+     0,
+     0,
+     1
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     1
+    ],
+    "comparator": [
+     0,
+     0,
+     1
+    ],
+    "value": [
+     0,
+     0,
+     1
+    ],
+    "unit": [
+     0,
+     0,
+     1
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": false,
+   "n_gold": 1,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Appendix K#1",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "numeric",
+   "fidelity_error": false
+  },
+  {
+   "id": "tsi-inf:Appendix S#8",
+   "counts": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "counts_verified": {
+    "parameter": [
+     0,
+     0,
+     0
+    ],
+    "comparator": [
+     0,
+     0,
+     0
+    ],
+    "value": [
+     0,
+     0,
+     0
+    ],
+    "unit": [
+     0,
+     0,
+     0
+    ],
+    "conditions": [
+     0,
+     0,
+     0
+    ]
+   },
+   "exact": true,
+   "n_gold": 0,
+   "n_pred": 0,
+   "json_valid": true,
+   "schema_valid": true,
+   "fidelity_items": 0,
+   "fidelity_errors": 0,
+   "quotes": 0,
+   "quotes_verbatim": 0,
+   "coarse_total": 0,
+   "coarse_correct": 0,
+   "stratum": "match",
+   "fidelity_error": false
+  }
+ ]
+}

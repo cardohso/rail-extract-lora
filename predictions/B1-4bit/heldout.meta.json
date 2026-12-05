@@ -1,0 +1,18 @@
+{
+ "system": "B1-4bit",
+ "split": "heldout",
+ "final": true,
+ "n": 30,
+ "backend": "hf:ibm-granite/granite-4.2-3b@4e9c275e+4bit",
+ "prompt": "v4",
+ "prompt_hash": "209f9de8d150",
+ "k": 0,
+ "example_ids": [],
+ "constrained": false,
+ "quant": "4bit",
+ "adapter": null,
+ "thinking": false,
+ "precision": "fp16",
+ "generation_seconds": 243.0,
+ "date": "2026-12-05"
+}
