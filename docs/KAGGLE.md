@@ -21,6 +21,14 @@ It needs the trained seed 1 adapter, which is not in the repository. Add it to t
 `adapter_config.json` and `adapter_model.safetensors` (any depth). The run records the SHA-256 of
 the weights it used. The method is described in `src/rail_extract/benchmark.py`.
 
+## Serving stage (`STAGE = "serving"`)
+
+A follow-up after the study ([SERVING.md](SERVING.md)). No dataset is needed: it downloads the public
+seed 1 adapter from Hugging Face and checks its SHA-256. It installs vLLM in a separate environment
+and tries it on 4 passages first. If that fails, the log is saved and only the Transformers
+configurations run. Expect about 2 hours. No new configuration starts after 2.2 hours, and each one
+is stopped after 40 minutes.
+
 ## If a run fails or you interrupt it
 
 Interrupting a cell stops its command now, but a run that was already started by an older version

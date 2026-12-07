@@ -1,0 +1,479 @@
+{
+ "split": "val",
+ "limit": 2048,
+ "lengths": {
+  "bench-B1-none": {
+   "p50": 10.0,
+   "p90": 290.5000000000001,
+   "p95": 438.7999999999997,
+   "max": 914,
+   "total": 5364,
+   "at_limit": 0,
+   "longest": [
+    {
+     "id": "tsi-prm:Annex §4.2.1.8#1",
+     "tokens": 914,
+     "predicted": 7,
+     "gold": 7,
+     "schema_valid": true
+    },
+    {
+     "id": "tsi-prm:Appendix M §M.2 CHARACTERISTICS#1",
+     "tokens": 664,
+     "predicted": 0,
+     "gold": 0,
+     "schema_valid": false
+    },
+    {
+     "id": "tsi-loc-pas:Annex §6.2.3.20#1",
+     "tokens": 482,
+     "predicted": 0,
+     "gold": 0,
+     "schema_valid": false
+    }
+   ]
+  },
+  "bench-B1-4bit": {
+   "p50": 101.5,
+   "p90": 333.3,
+   "p95": 465.2499999999996,
+   "max": 645,
+   "total": 7535,
+   "at_limit": 0,
+   "longest": [
+    {
+     "id": "tsi-prm:Annex §4.2.1.8#1",
+     "tokens": 645,
+     "predicted": 5,
+     "gold": 7,
+     "schema_valid": true
+    },
+    {
+     "id": "tsi-loc-pas:Annex §6.2.3.20#1",
+     "tokens": 636,
+     "predicted": 0,
+     "gold": 0,
+     "schema_valid": false
+    },
+    {
+     "id": "tsi-prm:Appendix M §M.2 CHARACTERISTICS#1",
+     "tokens": 526,
+     "predicted": 6,
+     "gold": 0,
+     "schema_valid": true
+    }
+   ]
+  },
+  "bench-L1-none": {
+   "p50": 6.0,
+   "p90": 238.2,
+   "p95": 325.6999999999996,
+   "max": 697,
+   "total": 5018,
+   "at_limit": 0,
+   "longest": [
+    {
+     "id": "tsi-prm:Appendix M §M.2 CHARACTERISTICS#1",
+     "tokens": 697,
+     "predicted": 0,
+     "gold": 0,
+     "schema_valid": false
+    },
+    {
+     "id": "tsi-loc-pas:Annex §4.2.4.5.4#2",
+     "tokens": 655,
+     "predicted": 8,
+     "gold": 3,
+     "schema_valid": true
+    },
+    {
+     "id": "tsi-prm:Annex §4.2.1.8#1",
+     "tokens": 386,
+     "predicted": 5,
+     "gold": 7,
+     "schema_valid": true
+    }
+   ]
+  },
+  "bench-L1-4bit": {
+   "p50": 6.0,
+   "p90": 187.80000000000007,
+   "p95": 316.24999999999983,
+   "max": 792,
+   "total": 3731,
+   "at_limit": 0,
+   "longest": [
+    {
+     "id": "tsi-prm:Appendix M §M.2 CHARACTERISTICS#1",
+     "tokens": 792,
+     "predicted": 0,
+     "gold": 0,
+     "schema_valid": false
+    },
+    {
+     "id": "tsi-prm:Annex §4.2.1.8#1",
+     "tokens": 379,
+     "predicted": 5,
+     "gold": 7,
+     "schema_valid": true
+    },
+    {
+     "id": "tsi-prm:Annex §5.3.1.3#2",
+     "tokens": 341,
+     "predicted": 0,
+     "gold": 4,
+     "schema_valid": false
+    }
+   ]
+  },
+  "L1-C2-s1": {
+   "p50": 6.0,
+   "p90": 238.2,
+   "p95": 325.6999999999996,
+   "max": 697,
+   "total": 5018,
+   "at_limit": 0,
+   "longest": [
+    {
+     "id": "tsi-prm:Appendix M §M.2 CHARACTERISTICS#1",
+     "tokens": 697,
+     "predicted": 0,
+     "gold": 0,
+     "schema_valid": false
+    },
+    {
+     "id": "tsi-loc-pas:Annex §4.2.4.5.4#2",
+     "tokens": 655,
+     "predicted": 8,
+     "gold": 3,
+     "schema_valid": true
+    },
+    {
+     "id": "tsi-prm:Annex §4.2.1.8#1",
+     "tokens": 386,
+     "predicted": 5,
+     "gold": 7,
+     "schema_valid": true
+    }
+   ]
+  },
+  "L1-C2-s2": {
+   "p50": 6.0,
+   "p90": 218.2,
+   "p95": 280.39999999999975,
+   "max": 1409,
+   "total": 4812,
+   "at_limit": 0,
+   "longest": [
+    {
+     "id": "tsi-prm:Appendix M §M.2 CHARACTERISTICS#1",
+     "tokens": 1409,
+     "predicted": 0,
+     "gold": 0,
+     "schema_valid": false
+    },
+    {
+     "id": "tsi-prm:Annex §4.2.1.8#1",
+     "tokens": 365,
+     "predicted": 5,
+     "gold": 7,
+     "schema_valid": true
+    },
+    {
+     "id": "tsi-loc-pas:Annex §4.2.9.3.7#1",
+     "tokens": 320,
+     "predicted": 3,
+     "gold": 1,
+     "schema_valid": true
+    }
+   ]
+  },
+  "L1-C2-s3": {
+   "p50": 6.0,
+   "p90": 203.10000000000002,
+   "p95": 272.3999999999998,
+   "max": 688,
+   "total": 3861,
+   "at_limit": 0,
+   "longest": [
+    {
+     "id": "tsi-prm:Appendix M §M.2 CHARACTERISTICS#1",
+     "tokens": 688,
+     "predicted": 0,
+     "gold": 0,
+     "schema_valid": false
+    },
+    {
+     "id": "tsi-prm:Annex §4.2.1.8#1",
+     "tokens": 375,
+     "predicted": 5,
+     "gold": 7,
+     "schema_valid": true
+    },
+    {
+     "id": "tsi-loc-pas:Annex §4.2.7.1.2#1",
+     "tokens": 303,
+     "predicted": 4,
+     "gold": 4,
+     "schema_valid": true
+    }
+   ]
+  }
+ },
+ "batches": {
+  "B1-none": [
+   {
+    "batch_size": 1,
+    "steps": 5364,
+    "slots_used": 1.0,
+    "seconds_per_step": 0.0495653733944819,
+    "same_total_tokens": false
+   },
+   {
+    "batch_size": 4,
+    "steps": 3889,
+    "slots_used": 0.35345282024248814,
+    "seconds_per_step": 0.08182303339521704,
+    "same_total_tokens": false
+   },
+   {
+    "batch_size": 8,
+    "steps": 2323,
+    "slots_used": 0.30749828021096076,
+    "seconds_per_step": 0.12111266127292314,
+    "same_total_tokens": false
+   },
+   {
+    "batch_size": 16,
+    "steps": 1795,
+    "slots_used": 0.20583269378357635,
+    "seconds_per_step": 0.20611012450362143,
+    "same_total_tokens": false
+   }
+  ],
+  "B1-4bit": [
+   {
+    "batch_size": 1,
+    "steps": 7535,
+    "slots_used": 1.0,
+    "seconds_per_step": 0.06904210895514304,
+    "same_total_tokens": false
+   },
+   {
+    "batch_size": 4,
+    "steps": 3757,
+    "slots_used": 0.5082973556395035,
+    "seconds_per_step": 0.08839041329837627,
+    "same_total_tokens": false
+   },
+   {
+    "batch_size": 8,
+    "steps": 2318,
+    "slots_used": 0.4201985277715815,
+    "seconds_per_step": 0.1321110814818815,
+    "same_total_tokens": false
+   },
+   {
+    "batch_size": 16,
+    "steps": 1655,
+    "slots_used": 0.30077438927031774,
+    "seconds_per_step": 0.22020729009546838,
+    "same_total_tokens": false
+   }
+  ],
+  "L1-none": [
+   {
+    "batch_size": 1,
+    "steps": 5018,
+    "slots_used": 1.0,
+    "seconds_per_step": 0.0816843768868075,
+    "same_total_tokens": true
+   },
+   {
+    "batch_size": 4,
+    "steps": 3092,
+    "slots_used": 0.4145736946463979,
+    "seconds_per_step": 0.0951038783609314,
+    "same_total_tokens": true
+   },
+   {
+    "batch_size": 8,
+    "steps": 2151,
+    "slots_used": 0.30567738791423,
+    "seconds_per_step": 0.12680306306136696,
+    "same_total_tokens": true
+   },
+   {
+    "batch_size": 16,
+    "steps": 1724,
+    "slots_used": 0.19497979483991296,
+    "seconds_per_step": 0.21009089158120642,
+    "same_total_tokens": true
+   }
+  ],
+  "L1-4bit": [
+   {
+    "batch_size": 1,
+    "steps": 3731,
+    "slots_used": 1.0,
+    "seconds_per_step": 0.11473872092522072,
+    "same_total_tokens": true
+   },
+   {
+    "batch_size": 4,
+    "steps": 2479,
+    "slots_used": 0.3859122879602813,
+    "seconds_per_step": 0.1319129012876161,
+    "same_total_tokens": false
+   },
+   {
+    "batch_size": 8,
+    "steps": 1630,
+    "slots_used": 0.3034320104098894,
+    "seconds_per_step": 0.14201257112944812,
+    "same_total_tokens": true
+   },
+   {
+    "batch_size": 16,
+    "steps": 1369,
+    "slots_used": 0.18499603332011108,
+    "seconds_per_step": 0.22553389912929123,
+    "same_total_tokens": true
+   }
+  ]
+ },
+ "settings": {
+  "L1-C2-s1": {
+   "as run": {
+    "f1": 0.6388888888888888,
+    "schema_valid": 0.96,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   },
+   "limit 256": {
+    "f1": 0.5887640449438202,
+    "schema_valid": 0.92,
+    "outputs_changed": 3,
+    "tokens_saved": 967
+   },
+   "limit 512": {
+    "f1": 0.6252676659528907,
+    "schema_valid": 0.94,
+    "outputs_changed": 2,
+    "tokens_saved": 326
+   },
+   "limit 768": {
+    "f1": 0.6388888888888888,
+    "schema_valid": 0.96,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   },
+   "limit 1024": {
+    "f1": 0.6388888888888888,
+    "schema_valid": 0.96,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   },
+   "limit 1536": {
+    "f1": 0.6388888888888888,
+    "schema_valid": 0.96,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   },
+   "stop at first JSON": {
+    "f1": 0.5875912408759124,
+    "schema_valid": 0.98,
+    "outputs_changed": 1,
+    "tokens_saved": 1
+   }
+  },
+  "L1-C2-s2": {
+   "as run": {
+    "f1": 0.6496815286624203,
+    "schema_valid": 0.98,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   },
+   "limit 256": {
+    "f1": 0.605080831408776,
+    "schema_valid": 0.94,
+    "outputs_changed": 3,
+    "tokens_saved": 1323
+   },
+   "limit 512": {
+    "f1": 0.6496815286624203,
+    "schema_valid": 0.98,
+    "outputs_changed": 1,
+    "tokens_saved": 896
+   },
+   "limit 768": {
+    "f1": 0.6496815286624203,
+    "schema_valid": 0.98,
+    "outputs_changed": 1,
+    "tokens_saved": 640
+   },
+   "limit 1024": {
+    "f1": 0.6496815286624203,
+    "schema_valid": 0.98,
+    "outputs_changed": 1,
+    "tokens_saved": 384
+   },
+   "limit 1536": {
+    "f1": 0.6496815286624203,
+    "schema_valid": 0.98,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   },
+   "stop at first JSON": {
+    "f1": 0.6496815286624203,
+    "schema_valid": 0.98,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   }
+  },
+  "L1-C2-s3": {
+   "as run": {
+    "f1": 0.7017543859649122,
+    "schema_valid": 0.98,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   },
+   "limit 256": {
+    "f1": 0.5728155339805825,
+    "schema_valid": 0.94,
+    "outputs_changed": 3,
+    "tokens_saved": 595
+   },
+   "limit 512": {
+    "f1": 0.7017543859649122,
+    "schema_valid": 0.98,
+    "outputs_changed": 1,
+    "tokens_saved": 175
+   },
+   "limit 768": {
+    "f1": 0.7017543859649122,
+    "schema_valid": 0.98,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   },
+   "limit 1024": {
+    "f1": 0.7017543859649122,
+    "schema_valid": 0.98,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   },
+   "limit 1536": {
+    "f1": 0.7017543859649122,
+    "schema_valid": 0.98,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   },
+   "stop at first JSON": {
+    "f1": 0.7017543859649122,
+    "schema_valid": 0.98,
+    "outputs_changed": 0,
+    "tokens_saved": 0
+   }
+  }
+ }
+}
